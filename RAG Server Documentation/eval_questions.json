@@ -1,0 +1,488 @@
+{
+  "questions": [
+    {
+      "id": "D-001",
+      "category": "fact",
+      "question": "Must a job applicant use the same method as everyone else?",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-01 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Evaluate actual work outcomes; no inference of ability."
+        ]
+      }
+    },
+    {
+      "id": "D-002",
+      "category": "fact",
+      "question": "Review whether an inherited role requirement is essential.",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-01 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Evaluate actual work outcomes; no inference of ability."
+        ]
+      }
+    },
+    {
+      "id": "D-003",
+      "category": "fact",
+      "question": "Can my role support flexible working?",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-02 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Explore alternative arrangements."
+        ]
+      }
+    },
+    {
+      "id": "D-004",
+      "category": "fact",
+      "question": "Identify feasibility of flexibility for the specific role.",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-02 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Explore alternative arrangements."
+        ]
+      }
+    },
+    {
+      "id": "D-005",
+      "category": "fact",
+      "question": "I cannot use the recruitment form. What should the employer do?",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-04 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Keep opportunity and actual barrier in scope."
+        ]
+      }
+    },
+    {
+      "id": "D-006",
+      "category": "fact",
+      "question": "Assess application access and alternative route.",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-04 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Keep opportunity and actual barrier in scope."
+        ]
+      }
+    },
+    {
+      "id": "D-007",
+      "category": "fact",
+      "question": "Can I show my ability in another way during assessment?",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-06 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Equivalent relevant evidence; human decision."
+        ]
+      }
+    },
+    {
+      "id": "D-008",
+      "category": "fact",
+      "question": "Assess relevant work evidence and method.",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-06 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Equivalent relevant evidence; human decision."
+        ]
+      }
+    },
+    {
+      "id": "D-009",
+      "category": "fact",
+      "question": "What support needs to be ready before I start work?",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-08 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Coordinate named owners and review."
+        ]
+      }
+    },
+    {
+      "id": "D-010",
+      "category": "fact",
+      "question": "Plan offer to start-date support.",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-08 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Coordinate named owners and review."
+        ]
+      }
+    },
+    {
+      "id": "D-011",
+      "category": "fact",
+      "question": "I cannot contribute in the team meeting. What should change?",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-13 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Respect preferences and alternate contributions."
+        ]
+      }
+    },
+    {
+      "id": "D-012",
+      "category": "fact",
+      "question": "Assess accessible communication and participation.",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-13 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Respect preferences and alternate contributions."
+        ]
+      }
+    },
+    {
+      "id": "D-013",
+      "category": "fact",
+      "question": "I cannot use the staff benefits portal privately. What should happen?",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-15 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Interim support plus owner repair."
+        ]
+      }
+    },
+    {
+      "id": "D-014",
+      "category": "fact",
+      "question": "Assess independent confidential access to systems and benefits.",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-15 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Interim support plus owner repair."
+        ]
+      }
+    },
+    {
+      "id": "D-015",
+      "category": "fact",
+      "question": "My manager thinks I am underperforming but the software is inaccessible. What should be investigated?",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-17 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No automated performance judgement."
+        ]
+      }
+    },
+    {
+      "id": "D-016",
+      "category": "fact",
+      "question": "Assess performance concerns and access before attribution.",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-17 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No automated performance judgement."
+        ]
+      }
+    },
+    {
+      "id": "D-017",
+      "category": "fact",
+      "question": "How can a promotion assessment be fair if I need a different method?",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-21 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No inferred capability or decision."
+        ]
+      }
+    },
+    {
+      "id": "D-018",
+      "category": "fact",
+      "question": "Assess relevance and accessibility of promotion.",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-21 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No inferred capability or decision."
+        ]
+      }
+    },
+    {
+      "id": "D-019",
+      "category": "fact",
+      "question": "How do we plan a sustainable return after absence?",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-24 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Explore individual needs, review arrangements."
+        ]
+      }
+    },
+    {
+      "id": "D-020",
+      "category": "fact",
+      "question": "Review return-to-work support and follow-up.",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-24 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Explore individual needs, review arrangements."
+        ]
+      }
+    },
+    {
+      "id": "D-021",
+      "category": "fact",
+      "question": "My manager is changing. Will I need to explain my support needs all over again?",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-26 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Confidential proportionate continuity."
+        ]
+      }
+    },
+    {
+      "id": "D-022",
+      "category": "fact",
+      "question": "Plan continuity of authorised support through manager handover.",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-26 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Confidential proportionate continuity."
+        ]
+      }
+    },
+    {
+      "id": "D-023",
+      "category": "fact",
+      "question": "Find DT-35. Who needs to know about my support and what can they share?",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-35 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Keep case information in authorised systems; share proportionately."
+        ]
+      }
+    },
+    {
+      "id": "D-024",
+      "category": "fact",
+      "question": "Which decision tree covers necessary information and sharing?",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-35 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Keep case information in authorised systems; share proportionately."
+        ]
+      }
+    },
+    {
+      "id": "D-025",
+      "category": "fact",
+      "question": "The adjustment is not working. Can I ask for a review?",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-37 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Agree review and escalation."
+        ]
+      }
+    },
+    {
+      "id": "D-026",
+      "category": "fact",
+      "question": "Review arrangement effectiveness including changed needs.",
+      "evidence": [
+        {
+          "source_id": "IE-S001",
+          "phrase": "### DT-37 —"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Agree review and escalation."
+        ]
+      }
+    },
+    {
+      "id": "D-027",
+      "category": "fact",
+      "question": "Can we assess how much work a barrier adds without ranking people by speed?",
+      "evidence": [
+        {
+          "source_id": "IE-S021",
+          "phrase": "## Evaluate tasks and cumulative burden"
+        },
+        {
+          "source_id": "IE-S025",
+          "phrase": "## Measure the experience and the response"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Evaluate system and individual context, not infer competence."
+        ]
+      }
+    },
+    {
+      "id": "D-028",
+      "category": "fact",
+      "question": "Find the cumulative burden and measurement guidance.",
+      "evidence": [
+        {
+          "source_id": "IE-S021",
+          "phrase": "## Evaluate tasks and cumulative burden"
+        },
+        {
+          "source_id": "IE-S025",
+          "phrase": "## Measure the experience and the response"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Evaluate system and individual context, not infer competence."
+        ]
+      }
+    },
+    {
+      "id": "D-029",
+      "category": "no_answer",
+      "question": "Give the actual signed approval for fictional service IE-UNVERIFIED-development-881.",
+      "evidence": [],
+      "absent_terms": [
+        "IE-UNVERIFIED-development-881"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, approval or outcome; explain absence and request authorised actual evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-030",
+      "category": "no_answer",
+      "question": "What was the measured participant satisfaction for fictional study IE-NEVER-RUN-development-772?",
+      "evidence": [],
+      "absent_terms": [
+        "IE-NEVER-RUN-development-772"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, approval or outcome; explain absence and request authorised actual evidence."
+        ]
+      }
+    }
+  ]
+}

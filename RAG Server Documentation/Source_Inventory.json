@@ -1,0 +1,840 @@
+{
+  "schema_version": "1.1.0",
+  "source_repository": "Double-FW/Inclusion-for-Managers-and-HR-Systems",
+  "source_revision": "c5f16f46aa76172bc5980bf4256be7a2f5439fb1",
+  "source_count": 75,
+  "selection": "Full employment lifecycle decision trees and practical modules, methods, processes, roles, workflows, checklists, blank templates and advice-routing questions. Fictional scenarios and synthetic task observations excluded from the practical corpus; navigation pinned separately.",
+  "sources": [
+    {
+      "id": "IE-S001",
+      "path": "Inclusive_Employment_Lifecycle_Decision_Trees_v1_0.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "ef9d2417f2ef89fbb281fa178f044950b3d160c8"
+    },
+    {
+      "id": "IE-S002",
+      "path": "checklists/absence-and-return.md",
+      "kind": "markdown",
+      "authority": "review prompts; not completed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "0f5c73f95cea90d2b55758afc7688ba417a7e07b"
+    },
+    {
+      "id": "IE-S003",
+      "path": "checklists/adjustments.md",
+      "kind": "markdown",
+      "authority": "review prompts; not completed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "7ba72cfc918ff073a15c7091d7c8377802a70a8b"
+    },
+    {
+      "id": "IE-S004",
+      "path": "checklists/ai-support.md",
+      "kind": "markdown",
+      "authority": "review prompts; not completed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "db2ea2313f55208d3b959d529dbe4704958fc224"
+    },
+    {
+      "id": "IE-S005",
+      "path": "checklists/culture-and-progression.md",
+      "kind": "markdown",
+      "authority": "review prompts; not completed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "909ebe6dccaba593e34bd868a935fa0f589cb2cc"
+    },
+    {
+      "id": "IE-S006",
+      "path": "checklists/meetings.md",
+      "kind": "markdown",
+      "authority": "review prompts; not completed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "e0a0fbecb046772a25e06e0ad1d81690faa0d197"
+    },
+    {
+      "id": "IE-S007",
+      "path": "checklists/onboarding.md",
+      "kind": "markdown",
+      "authority": "review prompts; not completed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "3bc0a0f7bd62e5cbf9802e056fe1fd506917333a"
+    },
+    {
+      "id": "IE-S008",
+      "path": "checklists/performance-and-procedures.md",
+      "kind": "markdown",
+      "authority": "review prompts; not completed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "5e7d6c545d42872daa7d16bb82cbdd5d0f968c73"
+    },
+    {
+      "id": "IE-S009",
+      "path": "checklists/recruitment.md",
+      "kind": "markdown",
+      "authority": "review prompts; not completed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "82d9a15e718568c642d88fdba9fc733a9a1a9abc"
+    },
+    {
+      "id": "IE-S010",
+      "path": "checklists/systems-and-benefits.md",
+      "kind": "markdown",
+      "authority": "review prompts; not completed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "054cade5a115d199bb7299cb18206ae16460628a"
+    },
+    {
+      "id": "IE-S011",
+      "path": "checklists/team-activities.md",
+      "kind": "markdown",
+      "authority": "review prompts; not completed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "e395259a233e34ba745fc2c6c049e3563ead5d57"
+    },
+    {
+      "id": "IE-S012",
+      "path": "checklists/work-design-and-environment.md",
+      "kind": "markdown",
+      "authority": "review prompts; not completed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "32c7ab93ac8110d2e95def7542be044b875b38f3"
+    },
+    {
+      "id": "IE-S013",
+      "path": "data/barrier-catalogue.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "b4cb9b7feda3ef46a3a728148ea3150e6a0d9c33"
+    },
+    {
+      "id": "IE-S014",
+      "path": "data/outcome-measures.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "367bee7e0d3bf71d791ea66d356ebe4164383a1d"
+    },
+    {
+      "id": "IE-S015",
+      "path": "docs/01-foundations.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "307ed9f017d3fad66a44169e47167e33ed178c27"
+    },
+    {
+      "id": "IE-S016",
+      "path": "docs/02-recruitment.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "1c30b6961e1fbb7b091b276aa9b0d8691ff9a3b5"
+    },
+    {
+      "id": "IE-S017",
+      "path": "docs/03-onboarding.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "9ca89dffdad167e92fd394613a1caf117c254fb5"
+    },
+    {
+      "id": "IE-S018",
+      "path": "docs/04-communication.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "a1af71d8da6d8473880c5349d7b755df422ff607"
+    },
+    {
+      "id": "IE-S019",
+      "path": "docs/05-work-design.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "bb598b88d82c64462e65f106cdb1ce20a7e917e7"
+    },
+    {
+      "id": "IE-S020",
+      "path": "docs/06-adjustments.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "f1d3472e2b24d8befd5cc371fe65157a64c2a138"
+    },
+    {
+      "id": "IE-S021",
+      "path": "docs/07-systems.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "1c59cc55d2d8cde95588bc276c1234e13f00e9c6"
+    },
+    {
+      "id": "IE-S022",
+      "path": "docs/08-performance.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "2f33482625350e41738a71742949bcccd9ecabfa"
+    },
+    {
+      "id": "IE-S023",
+      "path": "docs/09-culture.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "23b06b8a83092d8fef738af4edb9b0efe177ea69"
+    },
+    {
+      "id": "IE-S024",
+      "path": "docs/10-ai.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "5703dcac41e1fa425cceac19d12cab561b2e0578"
+    },
+    {
+      "id": "IE-S025",
+      "path": "docs/11-evaluation.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "9845e0e4b6395ee00083686c6557952e5e0f802d"
+    },
+    {
+      "id": "IE-S026",
+      "path": "guidance/lifecycle-source-crosswalk.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "81d1ab1c2a9fd9a27054ff5290209d5e2eac08ce"
+    },
+    {
+      "id": "IE-S027",
+      "path": "guidance/opportunities-and-best-practice.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "18648edbd43e8678265c6f46b45fec7d8cf3a0c3"
+    },
+    {
+      "id": "IE-S028",
+      "path": "guidance/privacy-and-records.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "7becfc3a82c51810f6a682f2ddb8f75361278664"
+    },
+    {
+      "id": "IE-S029",
+      "path": "legal-questions/README.md",
+      "kind": "markdown",
+      "authority": "questions for qualified advice; not legal advice or law",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "95d04c32cbcce00435180c0a019885151a1f1b12"
+    },
+    {
+      "id": "IE-S030",
+      "path": "legal-questions/adjustments-performance-and-work.md",
+      "kind": "markdown",
+      "authority": "questions for qualified advice; not legal advice or law",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "b57f90700f21dc5f8473c748683216ebf98b78db"
+    },
+    {
+      "id": "IE-S031",
+      "path": "legal-questions/northern-ireland.md",
+      "kind": "markdown",
+      "authority": "questions for qualified advice; not legal advice or law",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "66af34266e8fe679df993ea853824ad3346f0f6d"
+    },
+    {
+      "id": "IE-S032",
+      "path": "legal-questions/privacy-ai-and-procurement.md",
+      "kind": "markdown",
+      "authority": "questions for qualified advice; not legal advice or law",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "aecd8c7cf5ee9862886ed2f6066389f2435a3bbd"
+    },
+    {
+      "id": "IE-S033",
+      "path": "legal-questions/recruitment-and-assessment.md",
+      "kind": "markdown",
+      "authority": "questions for qualified advice; not legal advice or law",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "9073e1cdcaf66e73fa0425bace4dd6e79b471ca3"
+    },
+    {
+      "id": "IE-S034",
+      "path": "legal-questions/scope-and-jurisdiction.md",
+      "kind": "markdown",
+      "authority": "questions for qualified advice; not legal advice or law",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "d3374724eb9bc9424be5f083f4913903f1a722b9"
+    },
+    {
+      "id": "IE-S035",
+      "path": "methods/barrier-conversations.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "9b80f500a33e61e7bde76beabe4573a379c931f8"
+    },
+    {
+      "id": "IE-S036",
+      "path": "methods/co-design-and-participation.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "b65c7e3f035b79459a39c50aaf22a1da86647973"
+    },
+    {
+      "id": "IE-S037",
+      "path": "methods/comparative-task-analysis.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "262d8053ff50fd0f4afea18529a3962ac03bc62a"
+    },
+    {
+      "id": "IE-S038",
+      "path": "methods/job-crafting.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "90d32fe6241da5ed83531ace4268490d6308e29b"
+    },
+    {
+      "id": "IE-S039",
+      "path": "methods/outcome-evaluation.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "7c2b858c298adcb85ab0ac778c6eeb0006dae906"
+    },
+    {
+      "id": "IE-S040",
+      "path": "methods/small-experiments.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "e95def9def0104c9f40aefaeedd3d05483609a80"
+    },
+    {
+      "id": "IE-S041",
+      "path": "processes/continuous-improvement.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "16b2bf0e9047c4685316f3733280b209f43bd875"
+    },
+    {
+      "id": "IE-S042",
+      "path": "processes/employment-lifecycle.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "2f3de71787a13267b34f548640176a1cb98ee432"
+    },
+    {
+      "id": "IE-S043",
+      "path": "processes/organisational-change.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "f41b9e95ce25d7af9dd1fc29b2d24174cbe1312c"
+    },
+    {
+      "id": "IE-S044",
+      "path": "processes/responsibilities-and-escalation.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "8ea0ff2014396fadde9492621723c0104442a6f8"
+    },
+    {
+      "id": "IE-S045",
+      "path": "roles/employees.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "3385b497302f972c8591c54eb5f32a2898f4259c"
+    },
+    {
+      "id": "IE-S046",
+      "path": "roles/hiring-managers.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "1c458cca80d5a2a00aba3ec3d2051f68392d8add"
+    },
+    {
+      "id": "IE-S047",
+      "path": "roles/hr.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "3de20eb5091628d9b997956d26b0051354d33d7b"
+    },
+    {
+      "id": "IE-S048",
+      "path": "roles/leaders-and-service-owners.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "907710d7b53a5064919c06fc51e007d8406db735"
+    },
+    {
+      "id": "IE-S049",
+      "path": "roles/line-managers.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "a5fc4eb5d5694ab48a051484bd17088a33cf7136"
+    },
+    {
+      "id": "IE-S050",
+      "path": "roles/teams.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "fc7b1ffae96474a7844cf91d199d372f8385ea41"
+    },
+    {
+      "id": "IE-S051",
+      "path": "sources/editorial-qualifications.md",
+      "kind": "markdown",
+      "authority": "editorial provenance or qualification; not primary law or participant evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "e21f40825175e1ca5141630f22f452b7c28dc5cd"
+    },
+    {
+      "id": "IE-S052",
+      "path": "sources/provenance-and-rights.md",
+      "kind": "markdown",
+      "authority": "editorial provenance or qualification; not primary law or participant evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "801b7bb1c7a6c14264c53b30a289f72e0c8d19b3"
+    },
+    {
+      "id": "IE-S053",
+      "path": "sources/source-register.md",
+      "kind": "markdown",
+      "authority": "editorial provenance or qualification; not primary law or participant evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "b3a7cb4c6c38dbc53171d72446d3cb5adb084dc3"
+    },
+    {
+      "id": "IE-S054",
+      "path": "templates/adjustment-decision.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "7d87694bb23d09b36abba80eb06e1f6c8cf1815d"
+    },
+    {
+      "id": "IE-S055",
+      "path": "templates/adjustment-request.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "a4cf573c9e38de7addea01d73d94fce600be560d"
+    },
+    {
+      "id": "IE-S056",
+      "path": "templates/adjustment-review.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "3356abfee77ea56c28a3616d90398018e4ea61fe"
+    },
+    {
+      "id": "IE-S057",
+      "path": "templates/ai-trial.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "ebf1d209e045c3020cbc70577825e79acaa15d22"
+    },
+    {
+      "id": "IE-S058",
+      "path": "templates/anonymised-learning.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "5d653a6912ee9cb840e7fb3be92e63c4ca2bfe0b"
+    },
+    {
+      "id": "IE-S059",
+      "path": "templates/communication-agreement.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "84033f845398799c36e8e864450e676695412945"
+    },
+    {
+      "id": "IE-S060",
+      "path": "templates/formal-meeting-access.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "b1b33bad97b9bfbd1bd1ac7391ad49231316c1ba"
+    },
+    {
+      "id": "IE-S061",
+      "path": "templates/interview-access-plan.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "12f83162e283400a4807119e8c31b03eaa24a202"
+    },
+    {
+      "id": "IE-S062",
+      "path": "templates/meeting-access-plan.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "820b0663ed1592972bc8e444b4f292a242f2bf89"
+    },
+    {
+      "id": "IE-S063",
+      "path": "templates/performance-review.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "b3120cb3f5709389ae274a989929cf8c2dc200d4"
+    },
+    {
+      "id": "IE-S064",
+      "path": "templates/progression-review.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "1d9c7eb3132c3684954d795f03ff618e5095c478"
+    },
+    {
+      "id": "IE-S065",
+      "path": "templates/recruitment-rubric.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "105baeedc6337ea011b50862eacbf587f6c12560"
+    },
+    {
+      "id": "IE-S066",
+      "path": "templates/return-to-work.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "498a6143623863f8f96886d2eca4eecc72a4a288"
+    },
+    {
+      "id": "IE-S067",
+      "path": "templates/supplier-issue.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "c3800ff6d9b55de9355f68677b5644a6e4ee60cd"
+    },
+    {
+      "id": "IE-S068",
+      "path": "templates/task-analysis.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "871ec4e5a6d51ce2ff117a09954ae1450baac746"
+    },
+    {
+      "id": "IE-S069",
+      "path": "templates/team-solution.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "90530df7544ee4737d2a8edbf1d63dcdf8685d57"
+    },
+    {
+      "id": "IE-S070",
+      "path": "templates/workplace-passport.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "89118f2bbec1eb178ecd2ec9070aef14f9e2bd73"
+    },
+    {
+      "id": "IE-S071",
+      "path": "workflows/adjustments.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "8347b94cc23dcbde729979cee77fbddc8c8ba4f8"
+    },
+    {
+      "id": "IE-S072",
+      "path": "workflows/ai-trials.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "9afc7305e8252ebf3253a043b913b29240badecf"
+    },
+    {
+      "id": "IE-S073",
+      "path": "workflows/fair-performance.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "7c8203a1bf5f8021c4657689fc9da2b50739b0d9"
+    },
+    {
+      "id": "IE-S074",
+      "path": "workflows/system-barriers.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "e13c8fd6b26c5aedcfee85eba19de048062ae081"
+    },
+    {
+      "id": "IE-S075",
+      "path": "workflows/team-solutions.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      },
+      "git_blob": "0dd747f4128e5cd4b38ec3f1fce2bda9bd2608a2"
+    }
+  ],
+  "dependency_blobs": {
+    "data/topic-and-outcome-index.md": "e0381d5083a2860049bac6e57061e006970e1b48",
+    "sources/input-coverage.md": "dbaf6c475bd3d4940bd3a254a0a9184869bc7f6a",
+    "sources/related-double-fw-knowledge.md": "0910cee3a4f05fce64f5e06b10bc792ba91db4c4"
+  },
+  "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c"
+}
