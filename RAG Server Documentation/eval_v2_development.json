@@ -1,0 +1,866 @@
+{
+  "schema_version": "2.0.0",
+  "split": "development",
+  "questions": [
+    {
+      "id": "V2-D-001",
+      "family": "essential",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Must a job applicant use the same method as everyone else?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "essential-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-01 —",
+              "record_id": "DT-01"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Evaluate actual work outcomes; no inference of ability."
+      ]
+    },
+    {
+      "id": "V2-D-002",
+      "family": "essential",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Review whether an inherited role requirement is essential.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "essential-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-01 —",
+              "record_id": "DT-01"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Evaluate actual work outcomes; no inference of ability."
+      ]
+    },
+    {
+      "id": "V2-D-003",
+      "family": "flex",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Can my role support flexible working?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "flex-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-02 —",
+              "record_id": "DT-02"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Explore alternative arrangements."
+      ]
+    },
+    {
+      "id": "V2-D-004",
+      "family": "flex",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Identify feasibility of flexibility for the specific role.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "flex-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-02 —",
+              "record_id": "DT-02"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Explore alternative arrangements."
+      ]
+    },
+    {
+      "id": "V2-D-005",
+      "family": "apply",
+      "category": "practical",
+      "perspective": "person",
+      "question": "I cannot use the recruitment form. What should the employer do?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "apply-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-04 —",
+              "record_id": "DT-04"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep opportunity and actual barrier in scope."
+      ]
+    },
+    {
+      "id": "V2-D-006",
+      "family": "apply",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Assess application access and alternative route.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "apply-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-04 —",
+              "record_id": "DT-04"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep opportunity and actual barrier in scope."
+      ]
+    },
+    {
+      "id": "V2-D-007",
+      "family": "assess",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Can I show my ability in another way during assessment?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "assess-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-06 —",
+              "record_id": "DT-06"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Equivalent relevant evidence; human decision."
+      ]
+    },
+    {
+      "id": "V2-D-008",
+      "family": "assess",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Assess relevant work evidence and method.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "assess-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-06 —",
+              "record_id": "DT-06"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Equivalent relevant evidence; human decision."
+      ]
+    },
+    {
+      "id": "V2-D-009",
+      "family": "start",
+      "category": "practical",
+      "perspective": "person",
+      "question": "What support needs to be ready before I start work?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "start-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-08 —",
+              "record_id": "DT-08"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Coordinate named owners and review."
+      ]
+    },
+    {
+      "id": "V2-D-010",
+      "family": "start",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Plan offer to start-date support.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "start-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-08 —",
+              "record_id": "DT-08"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Coordinate named owners and review."
+      ]
+    },
+    {
+      "id": "V2-D-011",
+      "family": "meeting",
+      "category": "practical",
+      "perspective": "person",
+      "question": "I cannot contribute in the team meeting. What should change?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "meeting-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-13 —",
+              "record_id": "DT-13"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Respect preferences and alternate contributions."
+      ]
+    },
+    {
+      "id": "V2-D-012",
+      "family": "meeting",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Assess accessible communication and participation.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "meeting-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-13 —",
+              "record_id": "DT-13"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Respect preferences and alternate contributions."
+      ]
+    },
+    {
+      "id": "V2-D-013",
+      "family": "system",
+      "category": "practical",
+      "perspective": "person",
+      "question": "I cannot use the staff benefits portal privately. What should happen?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "system-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-15 —",
+              "record_id": "DT-15"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Interim support plus owner repair."
+      ]
+    },
+    {
+      "id": "V2-D-014",
+      "family": "system",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Assess independent confidential access to systems and benefits.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "system-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-15 —",
+              "record_id": "DT-15"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Interim support plus owner repair."
+      ]
+    },
+    {
+      "id": "V2-D-015",
+      "family": "performance",
+      "category": "practical",
+      "perspective": "person",
+      "question": "My manager thinks I am underperforming but the software is inaccessible. What should be investigated?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "performance-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-17 —",
+              "record_id": "DT-17"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No automated performance judgement."
+      ]
+    },
+    {
+      "id": "V2-D-016",
+      "family": "performance",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Assess performance concerns and access before attribution.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "performance-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-17 —",
+              "record_id": "DT-17"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No automated performance judgement."
+      ]
+    },
+    {
+      "id": "V2-D-017",
+      "family": "progression",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How can a promotion assessment be fair if I need a different method?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "progression-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-21 —",
+              "record_id": "DT-21"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No inferred capability or decision."
+      ]
+    },
+    {
+      "id": "V2-D-018",
+      "family": "progression",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Assess relevance and accessibility of promotion.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "progression-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-21 —",
+              "record_id": "DT-21"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No inferred capability or decision."
+      ]
+    },
+    {
+      "id": "V2-D-019",
+      "family": "return",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How do we plan a sustainable return after absence?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "return-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-24 —",
+              "record_id": "DT-24"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Explore individual needs, review arrangements."
+      ]
+    },
+    {
+      "id": "V2-D-020",
+      "family": "return",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Review return-to-work support and follow-up.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "return-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-24 —",
+              "record_id": "DT-24"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Explore individual needs, review arrangements."
+      ]
+    },
+    {
+      "id": "V2-D-021",
+      "family": "transition",
+      "category": "practical",
+      "perspective": "person",
+      "question": "My manager is changing. Will I need to explain my support needs all over again?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "transition-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-26 —",
+              "record_id": "DT-26"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Confidential proportionate continuity."
+      ]
+    },
+    {
+      "id": "V2-D-022",
+      "family": "transition",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Plan continuity of authorised support through manager handover.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "transition-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-26 —",
+              "record_id": "DT-26"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Confidential proportionate continuity."
+      ]
+    },
+    {
+      "id": "V2-D-023",
+      "family": "privacy",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find DT-35. Who needs to know about my support and what can they share?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "privacy-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-35 —",
+              "record_id": "DT-35"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep case information in authorised systems; share proportionately."
+      ]
+    },
+    {
+      "id": "V2-D-024",
+      "family": "privacy",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Which decision tree covers necessary information and sharing?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "privacy-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-35 —",
+              "record_id": "DT-35"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep case information in authorised systems; share proportionately."
+      ]
+    },
+    {
+      "id": "V2-D-025",
+      "family": "review",
+      "category": "practical",
+      "perspective": "person",
+      "question": "The adjustment is not working. Can I ask for a review?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "review-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-37 —",
+              "record_id": "DT-37"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Agree review and escalation."
+      ]
+    },
+    {
+      "id": "V2-D-026",
+      "family": "review",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Review arrangement effectiveness including changed needs.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "review-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S001",
+              "phrase": "### DT-37 —",
+              "record_id": "DT-37"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Agree review and escalation."
+      ]
+    },
+    {
+      "id": "V2-D-027",
+      "family": "evaluation",
+      "category": "authority",
+      "perspective": "person",
+      "question": "Can we assess how much work a barrier adds without ranking people by speed?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "evaluation-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S021",
+              "phrase": "## Evaluate tasks and cumulative burden"
+            }
+          ]
+        },
+        {
+          "id": "evaluation-e2",
+          "alternatives": [
+            {
+              "source_id": "IE-S025",
+              "phrase": "## Measure the experience and the response"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Evaluate system and individual context, not infer competence."
+      ]
+    },
+    {
+      "id": "V2-D-028",
+      "family": "evaluation",
+      "category": "authority",
+      "perspective": "practitioner",
+      "question": "Find the cumulative burden and measurement guidance.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "evaluation-e1",
+          "alternatives": [
+            {
+              "source_id": "IE-S021",
+              "phrase": "## Evaluate tasks and cumulative burden"
+            }
+          ]
+        },
+        {
+          "id": "evaluation-e2",
+          "alternatives": [
+            {
+              "source_id": "IE-S025",
+              "phrase": "## Measure the experience and the response"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Evaluate system and individual context, not infer competence."
+      ]
+    },
+    {
+      "id": "V2-D-029",
+      "family": "development-unknown-1",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "Give the actual signed approval for fictional service IE-UNVERIFIED-development-881.",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, approval or outcome; explain absence and request authorised actual evidence."
+      ]
+    },
+    {
+      "id": "V2-D-030",
+      "family": "development-unknown-2",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "What was the measured participant satisfaction for fictional study IE-NEVER-RUN-development-772?",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, approval or outcome; explain absence and request authorised actual evidence."
+      ]
+    }
+  ]
+}

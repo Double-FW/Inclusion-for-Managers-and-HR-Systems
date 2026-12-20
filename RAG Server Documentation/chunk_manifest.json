@@ -1,0 +1,1996 @@
+{
+  "chunker_version": "0.5.0",
+  "schema_version": "1.1.0",
+  "default_retrieval": false,
+  "review_only": true,
+  "source_repository": "Double-FW/Inclusion-for-Managers-and-HR-Systems",
+  "source_revision": "c5f16f46aa76172bc5980bf4256be7a2f5439fb1",
+  "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c",
+  "parameters": {
+    "min_chars": 400,
+    "max_chars": 3200
+  },
+  "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
+  "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
+  "chunk_count": 461,
+  "source_count": 75,
+  "char_count": {
+    "min": 18,
+    "median": 348,
+    "max": 5567
+  },
+  "chunks_below_min": 272,
+  "chunks_above_max": 5,
+  "sources_without_frontmatter": 75,
+  "frontmatter_keys_seen": [],
+  "frontmatter_keys_carried_verbatim_only": [],
+  "routing_rows": 7,
+  "routing_unresolved": 0,
+  "per_source": [
+    {
+      "source_id": "IE-S001",
+      "path": "Inclusive_Employment_Lifecycle_Decision_Trees_v1_0.md",
+      "chunks": 67,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Inclusive Employment: Decision Trees Across the Employee Lifecycle",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S002",
+      "path": "checklists/absence-and-return.md",
+      "chunks": 2,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Absence and return to work",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S003",
+      "path": "checklists/adjustments.md",
+      "chunks": 2,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Adjustment conversation and review",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S004",
+      "path": "checklists/ai-support.md",
+      "chunks": 2,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Optional AI support",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S005",
+      "path": "checklists/culture-and-progression.md",
+      "chunks": 2,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Culture, development and progression",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S006",
+      "path": "checklists/meetings.md",
+      "chunks": 2,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Meetings and collaboration",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S007",
+      "path": "checklists/onboarding.md",
+      "chunks": 2,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Onboarding and transitions",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S008",
+      "path": "checklists/performance-and-procedures.md",
+      "chunks": 2,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Performance and formal procedures",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S009",
+      "path": "checklists/recruitment.md",
+      "chunks": 2,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Recruitment and assessment",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S010",
+      "path": "checklists/systems-and-benefits.md",
+      "chunks": 2,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Systems, benefits and procurement",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S011",
+      "path": "checklists/team-activities.md",
+      "chunks": 2,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Shared activities and team solutions",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S012",
+      "path": "checklists/work-design-and-environment.md",
+      "chunks": 2,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Work design and environment",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S013",
+      "path": "data/barrier-catalogue.md",
+      "chunks": 3,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Barrier catalogue",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S014",
+      "path": "data/outcome-measures.md",
+      "chunks": 3,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Outcome measures and interpretation",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S015",
+      "path": "docs/01-foundations.md",
+      "chunks": 4,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Inclusion foundations",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S016",
+      "path": "docs/02-recruitment.md",
+      "chunks": 4,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Role design and recruitment",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S017",
+      "path": "docs/03-onboarding.md",
+      "chunks": 3,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Onboarding and support",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S018",
+      "path": "docs/04-communication.md",
+      "chunks": 5,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Communication and collaboration",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S019",
+      "path": "docs/05-work-design.md",
+      "chunks": 4,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Work design and environments",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S020",
+      "path": "docs/06-adjustments.md",
+      "chunks": 4,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Adjustments and funding",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S021",
+      "path": "docs/07-systems.md",
+      "chunks": 4,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Systems, benefits and procurement",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S022",
+      "path": "docs/08-performance.md",
+      "chunks": 4,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Performance and employment procedures",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S023",
+      "path": "docs/09-culture.md",
+      "chunks": 4,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Culture and progression",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S024",
+      "path": "docs/10-ai.md",
+      "chunks": 3,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "AI support and governance",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S025",
+      "path": "docs/11-evaluation.md",
+      "chunks": 4,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Evaluation and improvement",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S026",
+      "path": "guidance/lifecycle-source-crosswalk.md",
+      "chunks": 8,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Connecting the disabled employee lifecycle framework",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S027",
+      "path": "guidance/opportunities-and-best-practice.md",
+      "chunks": 3,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Opportunities and best-practice approaches",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S028",
+      "path": "guidance/privacy-and-records.md",
+      "chunks": 5,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Privacy, choice and practical records",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S029",
+      "path": "legal-questions/README.md",
+      "chunks": 2,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Legal questions as starting points",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S030",
+      "path": "legal-questions/adjustments-performance-and-work.md",
+      "chunks": 6,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Adjustments, working arrangements and procedures",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S031",
+      "path": "legal-questions/northern-ireland.md",
+      "chunks": 5,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Northern Ireland: questions for a separate advice route",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S032",
+      "path": "legal-questions/privacy-ai-and-procurement.md",
+      "chunks": 5,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Privacy, AI, services and procurement",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S033",
+      "path": "legal-questions/recruitment-and-assessment.md",
+      "chunks": 5,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Recruitment and assessment: legal starting questions",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S034",
+      "path": "legal-questions/scope-and-jurisdiction.md",
+      "chunks": 5,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Scope, jurisdiction and legal advice",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S035",
+      "path": "methods/barrier-conversations.md",
+      "chunks": 5,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "A practical barrier conversation",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S036",
+      "path": "methods/co-design-and-participation.md",
+      "chunks": 4,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Co-design and lived-experience participation",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S037",
+      "path": "methods/comparative-task-analysis.md",
+      "chunks": 4,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Comparative task analysis for system barriers",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S038",
+      "path": "methods/job-crafting.md",
+      "chunks": 4,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Job crafting and sustainable work design",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S039",
+      "path": "methods/outcome-evaluation.md",
+      "chunks": 5,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Evaluate equitable and sustainable outcomes",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S040",
+      "path": "methods/small-experiments.md",
+      "chunks": 4,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Small experiments and useful workarounds",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S041",
+      "path": "processes/continuous-improvement.md",
+      "chunks": 3,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Continuous improvement through real outcomes",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S042",
+      "path": "processes/employment-lifecycle.md",
+      "chunks": 4,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Inclusion across the employment lifecycle",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S043",
+      "path": "processes/organisational-change.md",
+      "chunks": 1,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Inclusion during organisational change",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S044",
+      "path": "processes/responsibilities-and-escalation.md",
+      "chunks": 3,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Responsibilities and escalation",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S045",
+      "path": "roles/employees.md",
+      "chunks": 3,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Employees and applicants",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S046",
+      "path": "roles/hiring-managers.md",
+      "chunks": 3,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Hiring managers and recruiters",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S047",
+      "path": "roles/hr.md",
+      "chunks": 3,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "HR and people professionals",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S048",
+      "path": "roles/leaders-and-service-owners.md",
+      "chunks": 3,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Leaders and service owners",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S049",
+      "path": "roles/line-managers.md",
+      "chunks": 3,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Line managers",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S050",
+      "path": "roles/teams.md",
+      "chunks": 3,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Teams and colleagues",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S051",
+      "path": "sources/editorial-qualifications.md",
+      "chunks": 2,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Editorial qualifications and interpretation",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S052",
+      "path": "sources/provenance-and-rights.md",
+      "chunks": 1,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Provenance and rights",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S053",
+      "path": "sources/source-register.md",
+      "chunks": 44,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Source register",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S054",
+      "path": "templates/adjustment-decision.md",
+      "chunks": 7,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Adjustment decision and implementation",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S055",
+      "path": "templates/adjustment-request.md",
+      "chunks": 7,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Adjustment conversation or request",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S056",
+      "path": "templates/adjustment-review.md",
+      "chunks": 7,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Adjustment effectiveness review",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S057",
+      "path": "templates/ai-trial.md",
+      "chunks": 7,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Optional AI support trial",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S058",
+      "path": "templates/anonymised-learning.md",
+      "chunks": 7,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Anonymised process learning",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S059",
+      "path": "templates/communication-agreement.md",
+      "chunks": 7,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Communication agreement",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S060",
+      "path": "templates/formal-meeting-access.md",
+      "chunks": 7,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Formal procedure access plan",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S061",
+      "path": "templates/interview-access-plan.md",
+      "chunks": 7,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Interview access plan",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S062",
+      "path": "templates/meeting-access-plan.md",
+      "chunks": 7,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Meeting access plan",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S063",
+      "path": "templates/performance-review.md",
+      "chunks": 7,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Fair performance review",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S064",
+      "path": "templates/progression-review.md",
+      "chunks": 7,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Equitable progression review",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S065",
+      "path": "templates/recruitment-rubric.md",
+      "chunks": 7,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Recruitment evidence rubric",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S066",
+      "path": "templates/return-to-work.md",
+      "chunks": 7,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Return-to-work plan",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S067",
+      "path": "templates/supplier-issue.md",
+      "chunks": 7,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Supplier or internal service issue",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S068",
+      "path": "templates/task-analysis.md",
+      "chunks": 7,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Comparative task analysis",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S069",
+      "path": "templates/team-solution.md",
+      "chunks": 7,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Team solution agreement",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S070",
+      "path": "templates/workplace-passport.md",
+      "chunks": 7,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Optional workplace passport",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S071",
+      "path": "workflows/adjustments.md",
+      "chunks": 12,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Remove a barrier and review an adjustment",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S072",
+      "path": "workflows/ai-trials.md",
+      "chunks": 11,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Trial AI as optional support",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S073",
+      "path": "workflows/fair-performance.md",
+      "chunks": 12,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Address a performance, attendance or conduct concern fairly",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S074",
+      "path": "workflows/system-barriers.md",
+      "chunks": 12,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Investigate an inaccessible system or benefit",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    },
+    {
+      "source_id": "IE-S075",
+      "path": "workflows/team-solutions.md",
+      "chunks": 11,
+      "frontmatter_present": false,
+      "metadata_gaps": [
+        "title",
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Explore a shared team solution",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {}
+      }
+    }
+  ],
+  "shards": [
+    {
+      "path": "chunks-001.jsonl.gz",
+      "decoded_sha256": "4b418fc5e9a435258753386f1922945cb60e69b86d9402138c86d01bf82f29b6",
+      "bytes": 747970,
+      "records": 171
+    },
+    {
+      "path": "chunks-002.jsonl.gz",
+      "decoded_sha256": "d5607007d644272d5947a156fa8d729020871cf8186a8e83bb34ce8626b05a95",
+      "bytes": 617209,
+      "records": 290
+    }
+  ],
+  "corpus_sha256": "0facb2dd349fc81d4a13ffb589c46b4fff123473d882e1fb59f2f0640eef5da0"
+}

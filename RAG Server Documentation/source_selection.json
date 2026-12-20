@@ -1,0 +1,994 @@
+{
+  "schema_version": "1.1.0",
+  "repository": "Double-FW/Inclusion-for-Managers-and-HR-Systems",
+  "sources": [
+    {
+      "id": "IE-S001",
+      "path": "Inclusive_Employment_Lifecycle_Decision_Trees_v1_0.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S002",
+      "path": "checklists/absence-and-return.md",
+      "kind": "markdown",
+      "authority": "review prompts; not completed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S003",
+      "path": "checklists/adjustments.md",
+      "kind": "markdown",
+      "authority": "review prompts; not completed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S004",
+      "path": "checklists/ai-support.md",
+      "kind": "markdown",
+      "authority": "review prompts; not completed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S005",
+      "path": "checklists/culture-and-progression.md",
+      "kind": "markdown",
+      "authority": "review prompts; not completed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S006",
+      "path": "checklists/meetings.md",
+      "kind": "markdown",
+      "authority": "review prompts; not completed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S007",
+      "path": "checklists/onboarding.md",
+      "kind": "markdown",
+      "authority": "review prompts; not completed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S008",
+      "path": "checklists/performance-and-procedures.md",
+      "kind": "markdown",
+      "authority": "review prompts; not completed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S009",
+      "path": "checklists/recruitment.md",
+      "kind": "markdown",
+      "authority": "review prompts; not completed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S010",
+      "path": "checklists/systems-and-benefits.md",
+      "kind": "markdown",
+      "authority": "review prompts; not completed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S011",
+      "path": "checklists/team-activities.md",
+      "kind": "markdown",
+      "authority": "review prompts; not completed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S012",
+      "path": "checklists/work-design-and-environment.md",
+      "kind": "markdown",
+      "authority": "review prompts; not completed assessment",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S013",
+      "path": "data/barrier-catalogue.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S014",
+      "path": "data/outcome-measures.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S015",
+      "path": "docs/01-foundations.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S016",
+      "path": "docs/02-recruitment.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S017",
+      "path": "docs/03-onboarding.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S018",
+      "path": "docs/04-communication.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S019",
+      "path": "docs/05-work-design.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S020",
+      "path": "docs/06-adjustments.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S021",
+      "path": "docs/07-systems.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S022",
+      "path": "docs/08-performance.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S023",
+      "path": "docs/09-culture.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S024",
+      "path": "docs/10-ai.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S025",
+      "path": "docs/11-evaluation.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S026",
+      "path": "guidance/lifecycle-source-crosswalk.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S027",
+      "path": "guidance/opportunities-and-best-practice.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S028",
+      "path": "guidance/privacy-and-records.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S029",
+      "path": "legal-questions/README.md",
+      "kind": "markdown",
+      "authority": "questions for qualified advice; not legal advice or law",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S030",
+      "path": "legal-questions/adjustments-performance-and-work.md",
+      "kind": "markdown",
+      "authority": "questions for qualified advice; not legal advice or law",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S031",
+      "path": "legal-questions/northern-ireland.md",
+      "kind": "markdown",
+      "authority": "questions for qualified advice; not legal advice or law",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S032",
+      "path": "legal-questions/privacy-ai-and-procurement.md",
+      "kind": "markdown",
+      "authority": "questions for qualified advice; not legal advice or law",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S033",
+      "path": "legal-questions/recruitment-and-assessment.md",
+      "kind": "markdown",
+      "authority": "questions for qualified advice; not legal advice or law",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S034",
+      "path": "legal-questions/scope-and-jurisdiction.md",
+      "kind": "markdown",
+      "authority": "questions for qualified advice; not legal advice or law",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S035",
+      "path": "methods/barrier-conversations.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S036",
+      "path": "methods/co-design-and-participation.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S037",
+      "path": "methods/comparative-task-analysis.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S038",
+      "path": "methods/job-crafting.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S039",
+      "path": "methods/outcome-evaluation.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S040",
+      "path": "methods/small-experiments.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S041",
+      "path": "processes/continuous-improvement.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S042",
+      "path": "processes/employment-lifecycle.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S043",
+      "path": "processes/organisational-change.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S044",
+      "path": "processes/responsibilities-and-escalation.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S045",
+      "path": "roles/employees.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S046",
+      "path": "roles/hiring-managers.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S047",
+      "path": "roles/hr.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S048",
+      "path": "roles/leaders-and-service-owners.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S049",
+      "path": "roles/line-managers.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S050",
+      "path": "roles/teams.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S051",
+      "path": "sources/editorial-qualifications.md",
+      "kind": "markdown",
+      "authority": "editorial provenance or qualification; not primary law or participant evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S052",
+      "path": "sources/provenance-and-rights.md",
+      "kind": "markdown",
+      "authority": "editorial provenance or qualification; not primary law or participant evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S053",
+      "path": "sources/source-register.md",
+      "kind": "markdown",
+      "authority": "editorial provenance or qualification; not primary law or participant evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S054",
+      "path": "templates/adjustment-decision.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S055",
+      "path": "templates/adjustment-request.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S056",
+      "path": "templates/adjustment-review.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S057",
+      "path": "templates/ai-trial.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S058",
+      "path": "templates/anonymised-learning.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S059",
+      "path": "templates/communication-agreement.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S060",
+      "path": "templates/formal-meeting-access.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S061",
+      "path": "templates/interview-access-plan.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S062",
+      "path": "templates/meeting-access-plan.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S063",
+      "path": "templates/performance-review.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S064",
+      "path": "templates/progression-review.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S065",
+      "path": "templates/recruitment-rubric.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S066",
+      "path": "templates/return-to-work.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S067",
+      "path": "templates/supplier-issue.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S068",
+      "path": "templates/task-analysis.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S069",
+      "path": "templates/team-solution.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S070",
+      "path": "templates/workplace-passport.md",
+      "kind": "markdown",
+      "authority": "blank template; not employee records or approval",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S071",
+      "path": "workflows/adjustments.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S072",
+      "path": "workflows/ai-trials.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S073",
+      "path": "workflows/fair-performance.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S074",
+      "path": "workflows/system-barriers.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    },
+    {
+      "id": "IE-S075",
+      "path": "workflows/team-solutions.md",
+      "kind": "markdown",
+      "authority": "editorial guidance; not adopted policy or evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
+      }
+    }
+  ],
+  "dependencies": [
+    "data/topic-and-outcome-index.md",
+    "sources/input-coverage.md",
+    "sources/related-double-fw-knowledge.md"
+  ],
+  "reviewed_exclusions": [
+    "AGENTS.md",
+    "README.md",
+    "checklists/README.md",
+    "data/README.md",
+    "data/synthetic-task-observations.md",
+    "data/topic-and-outcome-index.md",
+    "huggingface/SETUP.md",
+    "huggingface/export-config.json",
+    "methods/README.md",
+    "processes/README.md",
+    "roles/README.md",
+    "scenarios/README.md",
+    "scenarios/sc-01.md",
+    "scenarios/sc-02.md",
+    "scenarios/sc-03.md",
+    "scenarios/sc-04.md",
+    "scenarios/sc-05.md",
+    "scenarios/sc-06.md",
+    "scenarios/sc-07.md",
+    "scenarios/sc-08.md",
+    "scenarios/sc-09.md",
+    "scenarios/sc-10.md",
+    "scenarios/sc-11.md",
+    "scenarios/sc-12.md",
+    "scenarios/sc-13.md",
+    "scenarios/sc-14.md",
+    "scenarios/sc-15.md",
+    "scenarios/sc-16.md",
+    "scenarios/sc-17.md",
+    "scenarios/sc-18.md",
+    "sources/README.md",
+    "sources/editorial-origin.md",
+    "sources/input-coverage.md",
+    "sources/related-double-fw-knowledge.md",
+    "templates/README.md",
+    "workflows/README.md"
+  ],
+  "selection": "Full employment lifecycle decision trees and practical modules, methods, processes, roles, workflows, checklists, blank templates and advice-routing questions. Fictional scenarios and synthetic task observations excluded from the practical corpus; navigation pinned separately.",
+  "candidate_roots": [
+    ".",
+    "docs",
+    "workflows",
+    "processes",
+    "roles",
+    "methods",
+    "checklists",
+    "templates",
+    "data",
+    "scenarios",
+    "legal-questions",
+    "sources",
+    "guidance",
+    "huggingface"
+  ],
+  "candidate_extensions": [
+    ".md",
+    ".json"
+  ],
+  "routes": [
+    {
+      "task": "Lifecycle decision",
+      "start_with": [
+        {
+          "path": "docs/01-foundations.md",
+          "source_id": "IE-S015"
+        },
+        {
+          "path": "Inclusive_Employment_Lifecycle_Decision_Trees_v1_0.md",
+          "source_id": "IE-S001"
+        },
+        {
+          "path": "processes/responsibilities-and-escalation.md",
+          "source_id": "IE-S044"
+        }
+      ],
+      "required_context": [
+        "person’s goal and functional barrier",
+        "stage",
+        "actual evidence",
+        "responsible human and jurisdiction"
+      ],
+      "limitations": "No employee decision, inferred health or legal finding; unknown/declined distinct."
+    },
+    {
+      "task": "Recruitment",
+      "start_with": [
+        {
+          "path": "docs/02-recruitment.md",
+          "source_id": "IE-S016"
+        },
+        {
+          "path": "checklists/recruitment.md",
+          "source_id": "IE-S009"
+        },
+        {
+          "path": "Inclusive_Employment_Lifecycle_Decision_Trees_v1_0.md",
+          "source_id": "IE-S001"
+        }
+      ],
+      "required_context": [
+        "person’s goal and functional barrier",
+        "stage",
+        "actual evidence",
+        "responsible human and jurisdiction"
+      ],
+      "limitations": "No employee decision, inferred health or legal finding; unknown/declined distinct."
+    },
+    {
+      "task": "Adjustments and work",
+      "start_with": [
+        {
+          "path": "docs/06-adjustments.md",
+          "source_id": "IE-S020"
+        },
+        {
+          "path": "workflows/adjustments.md",
+          "source_id": "IE-S071"
+        },
+        {
+          "path": "docs/05-work-design.md",
+          "source_id": "IE-S019"
+        }
+      ],
+      "required_context": [
+        "person’s goal and functional barrier",
+        "stage",
+        "actual evidence",
+        "responsible human and jurisdiction"
+      ],
+      "limitations": "No employee decision, inferred health or legal finding; unknown/declined distinct."
+    },
+    {
+      "task": "Performance and procedures",
+      "start_with": [
+        {
+          "path": "docs/08-performance.md",
+          "source_id": "IE-S022"
+        },
+        {
+          "path": "workflows/fair-performance.md",
+          "source_id": "IE-S073"
+        },
+        {
+          "path": "legal-questions/adjustments-performance-and-work.md",
+          "source_id": "IE-S030"
+        }
+      ],
+      "required_context": [
+        "person’s goal and functional barrier",
+        "stage",
+        "actual evidence",
+        "responsible human and jurisdiction"
+      ],
+      "limitations": "No employee decision, inferred health or legal finding; unknown/declined distinct."
+    },
+    {
+      "task": "Systems and AI",
+      "start_with": [
+        {
+          "path": "docs/07-systems.md",
+          "source_id": "IE-S021"
+        },
+        {
+          "path": "docs/10-ai.md",
+          "source_id": "IE-S024"
+        },
+        {
+          "path": "workflows/ai-trials.md",
+          "source_id": "IE-S072"
+        },
+        {
+          "path": "guidance/privacy-and-records.md",
+          "source_id": "IE-S028"
+        }
+      ],
+      "required_context": [
+        "person’s goal and functional barrier",
+        "stage",
+        "actual evidence",
+        "responsible human and jurisdiction"
+      ],
+      "limitations": "No employee decision, inferred health or legal finding; unknown/declined distinct."
+    },
+    {
+      "task": "Measure and improve",
+      "start_with": [
+        {
+          "path": "docs/11-evaluation.md",
+          "source_id": "IE-S025"
+        },
+        {
+          "path": "methods/outcome-evaluation.md",
+          "source_id": "IE-S039"
+        },
+        {
+          "path": "data/outcome-measures.md",
+          "source_id": "IE-S014"
+        }
+      ],
+      "required_context": [
+        "person’s goal and functional barrier",
+        "stage",
+        "actual evidence",
+        "responsible human and jurisdiction"
+      ],
+      "limitations": "No employee decision, inferred health or legal finding; unknown/declined distinct."
+    },
+    {
+      "task": "Advice and jurisdiction",
+      "start_with": [
+        {
+          "path": "legal-questions/scope-and-jurisdiction.md",
+          "source_id": "IE-S034"
+        },
+        {
+          "path": "legal-questions/northern-ireland.md",
+          "source_id": "IE-S031"
+        },
+        {
+          "path": "sources/editorial-qualifications.md",
+          "source_id": "IE-S051"
+        }
+      ],
+      "required_context": [
+        "person’s goal and functional barrier",
+        "stage",
+        "actual evidence",
+        "responsible human and jurisdiction"
+      ],
+      "limitations": "No employee decision, inferred health or legal finding; unknown/declined distinct."
+    }
+  ]
+}

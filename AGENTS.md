@@ -101,3 +101,7 @@ After editing:
 - AI safeguards and trial: `docs/10-ai.md`, `workflows/ai-trials.md`
 - Sources, editorial limits, input traceability, and rights: `sources/README.md`
 - Blank prompt structures: `templates/README.md`
+
+## RAG and MCP review package
+
+Use the [RAG review package](RAG%20Server%20Documentation/README.md) for pinned source selection, a chunk manifest, task routing and retrieval checks. Default production retrieval is empty until authorised. Cite original committed sources and applicable IDs; preserve evidence roles and follow the existing instructions above. This package does not deploy a server or certify a service.

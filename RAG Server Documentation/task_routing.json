@@ -1,0 +1,181 @@
+[
+  {
+    "task": "Lifecycle decision",
+    "start_with": [
+      {
+        "path": "docs/01-foundations.md",
+        "source_id": "IE-S015"
+      },
+      {
+        "path": "Inclusive_Employment_Lifecycle_Decision_Trees_v1_0.md",
+        "source_id": "IE-S001"
+      },
+      {
+        "path": "processes/responsibilities-and-escalation.md",
+        "source_id": "IE-S044"
+      }
+    ],
+    "required_context": [
+      "person’s goal and functional barrier",
+      "stage",
+      "actual evidence",
+      "responsible human and jurisdiction"
+    ],
+    "limitations": "No employee decision, inferred health or legal finding; unknown/declined distinct.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Recruitment",
+    "start_with": [
+      {
+        "path": "docs/02-recruitment.md",
+        "source_id": "IE-S016"
+      },
+      {
+        "path": "checklists/recruitment.md",
+        "source_id": "IE-S009"
+      },
+      {
+        "path": "Inclusive_Employment_Lifecycle_Decision_Trees_v1_0.md",
+        "source_id": "IE-S001"
+      }
+    ],
+    "required_context": [
+      "person’s goal and functional barrier",
+      "stage",
+      "actual evidence",
+      "responsible human and jurisdiction"
+    ],
+    "limitations": "No employee decision, inferred health or legal finding; unknown/declined distinct.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Adjustments and work",
+    "start_with": [
+      {
+        "path": "docs/06-adjustments.md",
+        "source_id": "IE-S020"
+      },
+      {
+        "path": "workflows/adjustments.md",
+        "source_id": "IE-S071"
+      },
+      {
+        "path": "docs/05-work-design.md",
+        "source_id": "IE-S019"
+      }
+    ],
+    "required_context": [
+      "person’s goal and functional barrier",
+      "stage",
+      "actual evidence",
+      "responsible human and jurisdiction"
+    ],
+    "limitations": "No employee decision, inferred health or legal finding; unknown/declined distinct.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Performance and procedures",
+    "start_with": [
+      {
+        "path": "docs/08-performance.md",
+        "source_id": "IE-S022"
+      },
+      {
+        "path": "workflows/fair-performance.md",
+        "source_id": "IE-S073"
+      },
+      {
+        "path": "legal-questions/adjustments-performance-and-work.md",
+        "source_id": "IE-S030"
+      }
+    ],
+    "required_context": [
+      "person’s goal and functional barrier",
+      "stage",
+      "actual evidence",
+      "responsible human and jurisdiction"
+    ],
+    "limitations": "No employee decision, inferred health or legal finding; unknown/declined distinct.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Systems and AI",
+    "start_with": [
+      {
+        "path": "docs/07-systems.md",
+        "source_id": "IE-S021"
+      },
+      {
+        "path": "docs/10-ai.md",
+        "source_id": "IE-S024"
+      },
+      {
+        "path": "workflows/ai-trials.md",
+        "source_id": "IE-S072"
+      },
+      {
+        "path": "guidance/privacy-and-records.md",
+        "source_id": "IE-S028"
+      }
+    ],
+    "required_context": [
+      "person’s goal and functional barrier",
+      "stage",
+      "actual evidence",
+      "responsible human and jurisdiction"
+    ],
+    "limitations": "No employee decision, inferred health or legal finding; unknown/declined distinct.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Measure and improve",
+    "start_with": [
+      {
+        "path": "docs/11-evaluation.md",
+        "source_id": "IE-S025"
+      },
+      {
+        "path": "methods/outcome-evaluation.md",
+        "source_id": "IE-S039"
+      },
+      {
+        "path": "data/outcome-measures.md",
+        "source_id": "IE-S014"
+      }
+    ],
+    "required_context": [
+      "person’s goal and functional barrier",
+      "stage",
+      "actual evidence",
+      "responsible human and jurisdiction"
+    ],
+    "limitations": "No employee decision, inferred health or legal finding; unknown/declined distinct.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Advice and jurisdiction",
+    "start_with": [
+      {
+        "path": "legal-questions/scope-and-jurisdiction.md",
+        "source_id": "IE-S034"
+      },
+      {
+        "path": "legal-questions/northern-ireland.md",
+        "source_id": "IE-S031"
+      },
+      {
+        "path": "sources/editorial-qualifications.md",
+        "source_id": "IE-S051"
+      }
+    ],
+    "required_context": [
+      "person’s goal and functional barrier",
+      "stage",
+      "actual evidence",
+      "responsible human and jurisdiction"
+    ],
+    "limitations": "No employee decision, inferred health or legal finding; unknown/declined distinct.",
+    "unresolved_paths": []
+  }
+]
