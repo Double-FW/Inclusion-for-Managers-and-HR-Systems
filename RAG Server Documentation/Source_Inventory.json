@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1.0",
   "source_repository": "Double-FW/Inclusion-for-Managers-and-HR-Systems",
-  "source_revision": "c5f16f46aa76172bc5980bf4256be7a2f5439fb1",
-  "source_count": 75,
-  "selection": "Full employment lifecycle decision trees and practical modules, methods, processes, roles, workflows, checklists, blank templates and advice-routing questions. Fictional scenarios and synthetic task observations excluded from the practical corpus; navigation pinned separately.",
+  "source_revision": "fd1a46498839e251211cb9cb455e4aebc1dc50f0",
+  "source_count": 76,
+  "selection": "Full employment lifecycle decision trees and practical modules, methods, processes, roles, workflows, checklists, blank templates and advice-routing questions. Fictional scenarios and synthetic task observations excluded from the practical corpus; navigation pinned separately. Includes a separately qualified human-readable management and HR synthesis; its illustrative contrasts are fictional, not evidence.",
   "sources": [
     {
       "id": "IE-S001",
@@ -829,6 +829,18 @@
         "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
       },
       "git_blob": "0dd747f4128e5cd4b38ec3f1fce2bda9bd2608a2"
+    },
+    {
+      "id": "IE-S076",
+      "path": "Inclusive_Management_and_HR_Systems_Guide.md",
+      "kind": "markdown",
+      "authority": "editorial synthesis; not independent corroboration, adopted policy or employee evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "The guide is proposed practice, not a validated decision instrument. Illustrative contrasts are fictional, not participant or employee evidence. Retain original source IDs and boundaries. No inferred health, capability, employment decision or legal entitlement; actual case information stays confidential.",
+        "evidence_role": "explanatory_synthesis"
+      },
+      "git_blob": "67368c2abe61a0ef697504f37f333ba71dfb0fed"
     }
   ],
   "dependency_blobs": {

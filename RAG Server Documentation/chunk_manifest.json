@@ -4,7 +4,7 @@
   "default_retrieval": false,
   "review_only": true,
   "source_repository": "Double-FW/Inclusion-for-Managers-and-HR-Systems",
-  "source_revision": "c5f16f46aa76172bc5980bf4256be7a2f5439fb1",
+  "source_revision": "fd1a46498839e251211cb9cb455e4aebc1dc50f0",
   "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c",
   "parameters": {
     "min_chars": 400,
@@ -12,19 +12,30 @@
   },
   "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
   "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
-  "chunk_count": 461,
-  "source_count": 75,
+  "chunk_count": 553,
+  "source_count": 76,
   "char_count": {
     "min": 18,
-    "median": 348,
-    "max": 5567
+    "median": 379,
+    "max": 18694
   },
-  "chunks_below_min": 272,
-  "chunks_above_max": 5,
+  "chunks_below_min": 304,
+  "chunks_above_max": 48,
   "sources_without_frontmatter": 75,
-  "frontmatter_keys_seen": [],
-  "frontmatter_keys_carried_verbatim_only": [],
-  "routing_rows": 7,
+  "frontmatter_keys_seen": [
+    "document_type",
+    "example_status",
+    "language",
+    "license",
+    "source_role",
+    "status",
+    "title"
+  ],
+  "frontmatter_keys_carried_verbatim_only": [
+    "example_status",
+    "source_role"
+  ],
+  "routing_rows": 8,
   "routing_unresolved": 0,
   "per_source": [
     {
@@ -1976,21 +1987,56 @@
         "licence_source_key": null,
         "declared_metadata": {}
       }
+    },
+    {
+      "source_id": "IE-S076",
+      "path": "Inclusive_Management_and_HR_Systems_Guide.md",
+      "chunks": 92,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status"
+      ],
+      "metadata": {
+        "title": "Inclusive Management and HR Systems: A Practical Guide to Accessible, Fair and Effective People Management",
+        "status": "proposed editorial practice; not adopted employer policy or independently validated",
+        "approval_status": "unknown",
+        "licence": "MIT",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "explanatory_guide",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": "license",
+        "declared_metadata": {
+          "title": "Inclusive Management and HR Systems: A Practical Guide to Accessible, Fair and Effective People Management",
+          "status": "proposed editorial practice; not adopted employer policy or independently validated",
+          "document_type": "explanatory_guide",
+          "language": "en-GB",
+          "license": "MIT",
+          "source_role": "synthesis_not_independent_evidence",
+          "example_status": "Fictional illustrative contrasts; not participant testimony, observed employee evidence or verified outcomes"
+        }
+      }
     }
   ],
   "shards": [
     {
       "path": "chunks-001.jsonl.gz",
-      "decoded_sha256": "4b418fc5e9a435258753386f1922945cb60e69b86d9402138c86d01bf82f29b6",
+      "decoded_sha256": "690768f1749d181757d58c9dcbab66bfd7ac9211c0e091f88e4ff24742b0a204",
       "bytes": 747970,
       "records": 171
     },
     {
       "path": "chunks-002.jsonl.gz",
-      "decoded_sha256": "d5607007d644272d5947a156fa8d729020871cf8186a8e83bb34ce8626b05a95",
-      "bytes": 617209,
-      "records": 290
+      "decoded_sha256": "6f1bca1ed608d0a95d7f46aae66ad6a84bfbba5fd08a171084a326f6bbe9976e",
+      "bytes": 741507,
+      "records": 309
+    },
+    {
+      "path": "chunks-003.jsonl.gz",
+      "decoded_sha256": "f78c500d0dfb8e2da6d1985688b603bf92690f1bef2e8a703f33d20e1fc9dc63",
+      "bytes": 590030,
+      "records": 73
     }
   ],
-  "corpus_sha256": "0facb2dd349fc81d4a13ffb589c46b4fff123473d882e1fb59f2f0640eef5da0"
+  "corpus_sha256": "220796b238b4735fc5d8054e1f8a22c6f87f338049e03dbc4842d13c706e68cc"
 }
