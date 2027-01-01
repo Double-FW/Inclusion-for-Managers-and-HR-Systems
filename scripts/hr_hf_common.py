@@ -33,6 +33,8 @@ def load_config(root=ROOT):
         raise ValueError('Required files must also be approved.')
     if not set(cfg['synthetic_files']) <= set(paths) or cfg['decision_tree_file'] not in paths:
         raise ValueError('Synthetic and decision-tree paths must be approved source files.')
+    if cfg['management_guide_file'] not in cfg['required_files'] or cfg['management_guide_file'] in cfg['synthetic_files']:
+        raise ValueError('Management guide must be an approved required guidance source, not a standalone synthetic case.')
     return cfg
 
 def destination(value):

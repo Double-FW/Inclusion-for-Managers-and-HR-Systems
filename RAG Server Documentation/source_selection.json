@@ -751,6 +751,17 @@
       "source_context": {
         "qualification": "Do not infer disability, capability, decision or legal entitlement; actual case information stays confidential."
       }
+    },
+    {
+      "id": "IE-S076",
+      "path": "Inclusive_Management_and_HR_Systems_Guide.md",
+      "kind": "markdown",
+      "authority": "editorial synthesis; not independent corroboration, adopted policy or employee evidence",
+      "selection_role": "review_only",
+      "source_context": {
+        "qualification": "The guide is proposed practice, not a validated decision instrument. Illustrative contrasts are fictional, not participant or employee evidence. Retain original source IDs and boundaries. No inferred health, capability, employment decision or legal entitlement; actual case information stays confidential.",
+        "evidence_role": "explanatory_synthesis"
+      }
     }
   ],
   "dependencies": [
@@ -796,7 +807,7 @@
     "templates/README.md",
     "workflows/README.md"
   ],
-  "selection": "Full employment lifecycle decision trees and practical modules, methods, processes, roles, workflows, checklists, blank templates and advice-routing questions. Fictional scenarios and synthetic task observations excluded from the practical corpus; navigation pinned separately.",
+  "selection": "Full employment lifecycle decision trees and practical modules, methods, processes, roles, workflows, checklists, blank templates and advice-routing questions. Fictional scenarios and synthetic task observations excluded from the practical corpus; navigation pinned separately. Includes a separately qualified human-readable management and HR synthesis; its illustrative contrasts are fictional, not evidence.",
   "candidate_roots": [
     ".",
     "docs",
@@ -989,6 +1000,30 @@
         "responsible human and jurisdiction"
       ],
       "limitations": "No employee decision, inferred health or legal finding; unknown/declined distinct."
+    },
+    {
+      "task": "Inclusive management and HR systems orientation",
+      "start_with": [
+        {
+          "path": "Inclusive_Management_and_HR_Systems_Guide.md",
+          "source_id": "IE-S076"
+        },
+        {
+          "path": "docs/01-foundations.md",
+          "source_id": "IE-S015"
+        },
+        {
+          "path": "processes/responsibilities-and-escalation.md",
+          "source_id": "IE-S044"
+        }
+      ],
+      "required_context": [
+        "employee goal and functional barrier",
+        "role and authority",
+        "source guidance IDs and evidence status",
+        "jurisdiction and original qualifications"
+      ],
+      "limitations": "Synthesis for orientation, not independent evidence. Fictional contrasts are not employee evidence. No consequential employment decisions or inferred disability."
     }
   ]
 }

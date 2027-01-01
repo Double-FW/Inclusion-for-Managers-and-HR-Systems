@@ -184,6 +184,22 @@ class HRSyncTests(unittest.TestCase):
         self.assertIn('Supplemental public-source review:',register['text'])
         self.assertIn('2026-11-04',register['text']);self.assertIn('2026-11-22',register['text'])
 
+    def test_management_guide_topics_and_fictional_examples_remain_qualified(self):
+        cfg=common.load_config(ROOT); path=cfg['management_guide_file']
+        self.assertIn(path,cfg['required_files'])
+        self.build()
+        rows=[r for r in self.rows('knowledge_chunks.jsonl') if r['source_path']==path]
+        self.assertTrue(rows)
+        self.assertTrue(all(r['record_type']=='editorial_synthesis_with_fictional_examples_not_employee_evidence' for r in rows))
+        topics=[r for r in rows if '**Illustrative barrier.**' in r['text']]
+        self.assertEqual(len(topics),39)
+        for r in topics:
+            self.assertIn('**Illustrative better approach.**',r['text'])
+            self.assertIn('**Verifying the outcome.**',r['text'])
+            self.assertIn('Fictional illustrative contrasts',r['metadata_json'])
+            self.assertIn('not adopted employer policy',r['source_status'])
+        self.assertFalse(any(r['source_path']==path for r in self.rows('synthetic_examples.jsonl')))
+
     def test_shared_source_qualifications_remain_attached_to_each_register_entry(self):
         self.build()
         rows=[r for r in self.rows('knowledge_chunks.jsonl') if r['source_path']=='sources/source-register.md']

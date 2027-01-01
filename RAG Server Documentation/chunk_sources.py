@@ -112,7 +112,7 @@ def size_of(lines, start, end):
     return sum(len(l) + 1 for l in lines[start:end])
 
 
-def build_units(lines, body_start, title):
+def build_units(lines, body_start, title, guide=False):
     units, stack = [], []
     cur_start, cur_path, cur_level = body_start, [title], 0
     in_fence, fence, first_heading = False, "", True
@@ -134,11 +134,11 @@ def build_units(lines, body_start, title):
             continue
         level, text = len(m.group(1)), clean(m.group(2))
         boundary = i
-        if re.match(r"DT-\d{2}\b", text):
+        if guide or re.match(r"DT-\d{2}\b", text):
             j = i - 1
             while j >= cur_start and not lines[j].strip():
                 j -= 1
-            if j >= cur_start and re.fullmatch(r'<a id="dt-\d{2}"></a>', lines[j].strip()):
+            if j >= cur_start and re.fullmatch(r'<a id="[^"]+"></a>' if guide else r'<a id="dt-\d{2}"></a>', lines[j].strip()):
                 boundary = j
         emit(cur_start, boundary, cur_path, cur_level)
         if first_heading and level == 1 and text == title:
@@ -240,8 +240,10 @@ def chunk_source(source, raw_text, rev, repo_name, repo_licence, min_chars, max_
         gaps.insert(0, "title")
 
     units = []
-    for u in build_units(lines, body_start, title):
-        units.extend([u] if re.search(r"\b(?:DT-\d{2}|IDSO-\d+)\b", " ".join(u["path"])) else split_unit(lines, u, max_chars))
+    guide = source.get("source_context", {}).get("evidence_role") == "explanatory_synthesis"
+    for u in build_units(lines, body_start, title, guide=guide):
+        keep_guide_topic = guide and u["level"] == 4
+        units.extend([u] if keep_guide_topic or re.search(r"\b(?:DT-\d{2}|IDSO-\d+)\b", " ".join(u["path"])) else split_unit(lines, u, max_chars))
     # Keep IDSO sections whole, and avoid merging distinct headings.
     units = units
 
