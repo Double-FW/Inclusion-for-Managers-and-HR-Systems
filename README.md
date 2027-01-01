@@ -4,6 +4,10 @@
 
 A Markdown knowledge collection for people and retrieval-augmented generation (RAG). It explains barriers, practical approaches, methodologies, working arrangements, opportunities and outcomes across the employment lifecycle. The aim is equitable participation, dignity, autonomy and satisfaction, with legal compliance as an essential baseline rather than the whole objective.
 
+## Inclusive management and HR systems
+
+Read the [Inclusive Management and HR Systems guide](Inclusive_Management_and_HR_Systems_Guide.md) for the human-readable fourth guide in the Double FW inclusive employment collection. It connects the original 32 guidance IDs to management practices, adjustment services, HR processes, responsibility, evaluation and governance across 31 chapters. It complements the employee lifecycle, workplace design and corporate event guides. The examples are fictional contrasts, not employee evidence. The original modules and decision routes remain the controlling source for their specific qualifications; the guide is a synthesis, not independent corroboration.
+
 ## Start with a question
 
 | What do you need to understand or do? | Start here |

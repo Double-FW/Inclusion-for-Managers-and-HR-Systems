@@ -177,5 +177,30 @@
     ],
     "limitations": "No employee decision, inferred health or legal finding; unknown/declined distinct.",
     "unresolved_paths": []
+  },
+  {
+    "task": "Inclusive management and HR systems orientation",
+    "start_with": [
+      {
+        "path": "Inclusive_Management_and_HR_Systems_Guide.md",
+        "source_id": "IE-S076"
+      },
+      {
+        "path": "docs/01-foundations.md",
+        "source_id": "IE-S015"
+      },
+      {
+        "path": "processes/responsibilities-and-escalation.md",
+        "source_id": "IE-S044"
+      }
+    ],
+    "required_context": [
+      "employee goal and functional barrier",
+      "role and authority",
+      "source guidance IDs and evidence status",
+      "jurisdiction and original qualifications"
+    ],
+    "limitations": "Synthesis for orientation, not independent evidence. Fictional contrasts are not employee evidence. No consequential employment decisions or inferred disability.",
+    "unresolved_paths": []
   }
 ]

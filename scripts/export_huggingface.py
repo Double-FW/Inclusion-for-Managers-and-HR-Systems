@@ -39,6 +39,10 @@ def sections(text, max_level=2):
                     anchor = re.search(r'<a id="dt-\d{2}"></a>\r?\n\s*\Z', text[:offset])
                     if anchor:
                         start = anchor.start()
+                if max_level == 4:
+                    anchor = re.search(r'<a id="[^"]+"></a>\r?\n\s*\Z', text[:offset])
+                    if anchor:
+                        start = anchor.start()
                 if start == 0:
                     boundaries[0] = (start, title, parents[:])
                 else:
@@ -102,9 +106,10 @@ def build(root, output):
                 'source_reference_and_limitations' if path.startswith('sources/') else
                 'workflow_guidance_not_execution' if path.startswith(('workflows/','processes/')) else
                 'checklist_prompt_not_score_or_certificate' if path.startswith('checklists/') else
-                'agent_guidance' if path == 'AGENTS.md' else 'inclusive_employment_guidance')
+                'agent_guidance' if path == 'AGENTS.md' else
+                'editorial_synthesis_with_fictional_examples_not_employee_evidence' if path == cfg['management_guide_file'] else 'inclusive_employment_guidance')
         docs.append(row(path, 'document', path, text, 0, len(text), [], kind))
-        for key, title, body, a, b, hierarchy in sections(text, 3 if path == cfg['decision_tree_file'] else 2):
+        for key, title, body, a, b, hierarchy in sections(text, 4 if path == cfg['management_guide_file'] else 3 if path == cfg['decision_tree_file'] else 2):
             section_kind = 'decision_tree_routing_not_outcome_decision' if path == cfg['decision_tree_file'] and re.match(r'DT-\d{2}\b', title) else kind
             chunks.append(row(path, key, title, body, a, b, hierarchy, section_kind))
     if not docs or not chunks:
@@ -179,7 +184,7 @@ The first two views overlap. Do not concatenate them blindly. The `train` split 
 
 ## Section boundaries and context
 
-Normal Markdown is split at first/second-level headings outside fenced blocks. The decision-tree companion is additionally split at third-level headings so each DT route remains intact. HTML tree anchors remain with their corresponding tree. Source text is preserved exactly; headings, stable IE/DT/SC identifiers, qualifications and unknown/preference distinctions are not rewritten. Renaming a heading may change a section identifier.
+Normal Markdown is split at first/second-level headings outside fenced blocks. The management and HR guide is split through fourth-level headings to retain complete explanatory topics and their explicitly fictional contrasts. Its records are labelled editorial synthesis, not independent corroboration or employee evidence. The decision-tree companion is additionally split at third-level headings so each DT route remains intact. HTML tree anchors remain with their corresponding tree. Source text is preserved exactly; headings, stable IE/DT/SC identifiers, qualifications and unknown/preference distinctions are not rewritten. Renaming a heading may change a section identifier.
 
 Each record includes the exact original document introduction, source status where explicitly stated, context paths, any mentioned IE guidance IDs and a decision_tree_id for individual tree records. The introduction is a repeated context field; use the text field for exact source content. Context paths are retrieval references, not automatic runtime policy or permissions. Relative/fragment links inside text remain as authored; resolve them against the record's immutable source URL. Historical source entries marked Not retrieved retain their identities and limits; removed private links are not represented as recovered content. Shared source-register qualifications are retained in the attached document introduction.
 

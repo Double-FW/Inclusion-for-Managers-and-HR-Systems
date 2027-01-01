@@ -102,6 +102,10 @@ After editing:
 - Sources, editorial limits, input traceability, and rights: `sources/README.md`
 - Blank prompt structures: `templates/README.md`
 
+## Inclusive management and HR systems guide
+
+Use the [human-readable management and HR guide](Inclusive_Management_and_HR_Systems_Guide.md) for orientation and explanatory context; use the original topic, workflow, decision route and source qualification for specific decisions. Treat the guide as a synthesis, not independent corroboration of those original records. Its illustrative comparisons are fictional, not participant testimony or employee evidence. Retrieve the whole explanatory topic (barrier, action, responsibility, example and outcome), preserve the decision boundaries and distinguish text about verification from verification actually performed. Never use it to infer diagnosis, capability or entitlement, determine consequential employment outcomes or disclose case information.
+
 ## RAG and MCP review package
 
 Use the [RAG review package](RAG%20Server%20Documentation/README.md) for pinned source selection, a chunk manifest, task routing and retrieval checks. Default production retrieval is empty until authorised. Cite original committed sources and applicable IDs; preserve evidence roles and follow the existing instructions above. This package does not deploy a server or certify a service.

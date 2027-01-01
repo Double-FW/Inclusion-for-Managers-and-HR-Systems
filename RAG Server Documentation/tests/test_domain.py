@@ -23,6 +23,19 @@ class DomainContract(unittest.TestCase):
         else:
             self.assertEqual(sum(f.startswith('guidance/') for f in self.paths),23)
             self.assertNotIn('governance/source-review-register.json',self.paths)
+    def test_management_guide_topics_and_source_context(self):
+        path='Inclusive_Management_and_HR_Systems_Guide.md'
+        self.assertIn(path,self.paths)
+        chunks=[c for c in self.chunks if c['source_path']==path]
+        self.assertTrue(chunks)
+        self.assertTrue(all(c['selection_role']=='review_only' and c['source_context']['evidence_role']=='explanatory_synthesis' and 'fictional' in c['source_context']['qualification'] for c in chunks))
+        topics=[c for c in chunks if '**Illustrative barrier.**' in c['text']]
+        self.assertEqual(len(topics),39)
+        for c in topics:
+            self.assertIn('**Illustrative better approach.**',c['text'])
+            self.assertIn('**Verifying the outcome.**',c['text'])
+            self.assertIn('not adopted employer policy',c['status'])
+
     def test_record_qualifications(self):
         name=self.inventory['source_repository'].split('/')[-1]
         if name.startswith('LGIR'):

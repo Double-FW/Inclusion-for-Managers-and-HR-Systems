@@ -143,3 +143,8 @@ unchanged. Historical copies and downloads are not recalled by an update.
 IF SOMETHING LOOKS DIFFERENT
 Stop at the current screen and describe what you can see in the chat. We can
 work through it one action at a time. Exclude token values from screenshots.
+
+
+## Management and HR guide
+
+The export includes [Inclusive_Management_and_HR_Systems_Guide.md](../Inclusive_Management_and_HR_Systems_Guide.md) as a required editorial synthesis, split at fourth-level headings. Embedded illustrative comparisons are fictional and do not establish employee or research evidence. Original guidance and decision routes remain distinct; do not count the synthesis as independent corroboration. The separate review-only traceability and validation drafts are not exported.
